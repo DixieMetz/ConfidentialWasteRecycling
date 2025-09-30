@@ -1,5 +1,5 @@
 {
-  "name": "confidential-waste-recycling-dapp",
+  "name": "confidential-waste-recycling-dapp-v2",
   "version": "1.0.0",
   "description": "Confidential Waste Recycling DApp with FHE blockchain technology",
   "main": "public/index.html",

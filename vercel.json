@@ -3,52 +3,6 @@
   "public": true,
   "buildCommand": null,
   "outputDirectory": "public",
-  "installCommand": null,
-  "devCommand": null,
   "cleanUrls": false,
-  "trailingSlash": false,
-  "redirects": [],
-  "headers": [
-    {
-      "source": "/(.*\\.(mp4|avi|mov|wmv|flv|webm))",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "video/mp4"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/(.*\\.(png|jpg|jpeg|gif|svg|ico|webp))",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "image/*"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/contracts/(.*)",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/plain"
-        }
-      ]
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/index.html"
-    }
-  ]
+  "trailingSlash": false
 }
